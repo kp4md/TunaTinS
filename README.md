@@ -1,5 +1,25 @@
-# Arduino Nano Si5351 VFO Sketch TunaTinS_v2.3.1 with 10 MHz Calibration and Keyer
-Arduino Nano sketch for for Si5351 VFO and Bob Fontana AK3Y's Tuna Tin S QRPp CW Transmitter 
+# Arduino Nano Si5351 VFO Sketch TunaTinS_v2.3.2 with 10 MHz Calibration and Keyer (26 NOV 2026)
+
+## [TunaTinS_v2.3.2](https://github.com/kp4md/TunaTinS/releases/tag/v2.3.2) is an incremental release of the Tuna Tin S VFO/Low Power (QRP) HF transmitter Arduino Nano sketch incorporating the following changes since v2.3.1:
+
+1. **Corrects a bug** introduced in v2.3.0 that failed to apply and store the calculated ppb frequency calibration correction factor to non-volatile EEPROM memory upon exiting from the calibration routine;
+2. Restores the prior frequency calibration correction factor and the OLED displays a new **"Calibration Aborted!"** message if exiting the calibration routine without storing a new value. Previously, the calibration correction factor and its EEPROM value were left at zero ppb upon exiting the calibration routine that way;
+3. The OLED display explicitly shows a corresponding **"Saved Calibration!"** or a **"Saved Default Freq!"** message to confirm either of those operations;
+4. The sketch is further optimized to increase the size of free SRAM and Flash memory to facilitate future development.
+
+## Arduino IDE Compiler Report for the Arduino Nano:
+Sketch uses 28238 bytes (91%) of program storage space. Maximum is 30720 bytes.
+Global variables use 660 bytes (32%) of dynamic memory, leaving 1388 bytes for local variables. Maximum is 2048 bytes.
+
+**Full Changelog: [v2.3.0...v2.3.2](https://github.com/kp4md/TunaTinS/compare/v2.3.0...v2.3.2)**
+
+## [Download TunaTinS_v2.3.2 Arduino Nano Sketch](https://github.com/kp4md/TunaTinS/releases/tag/v2.3.2)
+## [Click here for the Full User Instruction Manual in the Wiki](https://github.com/kp4md/TunaTinS/wiki)
+
+## Required Libraries 
+Use the Arduino IDE Library Manager to install the [Adafruit SSD_1306 library](https://github.com/adafruit/Adafruit_SSD1306) and NT7S's [Etherkit Si5351 library](https://github.com/etherkit/Si5351Arduino) in the Arduino IDE before compiling this sketch. The Upload Procedure for the libraries and sketch is posted [in the Wiki](https://github.com/kp4md/TunaTinS/wiki/Arduino-Upload-Procedure)
+
+## Arduino Nano sketch for for Si5351 VFO and Bob Fontana AK3Y's Tuna Tin S QRPp CW Transmitter 
 
 This Arduino Nano Si5351 VFO code designed for the Tuna Tin S, a low power amateur radio radiotelegraphy (CW) transmitter designed by Bob Fontana, AK3Y, can also be used for a general purpose variable frequency oscillator.
 The full circuit description and construction details are published in December 2020 QST Journal with an update in the September 2022 issue https://www.arrl.org/qst . 
@@ -12,14 +32,13 @@ The NMØS Class E filter design tool is available at [Class E Design Spreadsheet
 ## Original Arduino Nano Sketch
 The original Arduino sketch code set up the Si5351 module for operation within one frequency band. 
 An encoder switch allowed selection of frequency and tuning steps within that one band. 
-The author's original Arduino sketch codes are accessible to ARRL members in the https://www.arrl.org/qst-in-depth archive for December 2020. 
+The author's original Arduino sketch codes are accessible to ARRL members in the https://www.arrl.org/qst-in-depth archive for the December 2020 issue of the QST journal. 
+This updated Arduino sketch is based on Fontana's original code with and incorporates the enhancements from previous versions.
+
+# Arduino Nano Si5351 VFO Sketch TunaTinS_v2.3.1 with 10 MHz Calibration and Keyer (15 DEC 2025)
+
 This updated Arduino sketch is based on Fontana's original code with the enhancements enumerated below.
-
 The original sketch required installation of the Adafruit SSD1306 (Adafruit_SSD1306.h) and the Adafruit Si5351 (Adafruit_SI5351.h) Libraries into the Arduino IDE for compilation. 
-
-# [Download TunaTinS_v2.3.1 Arduino Nano Sketch](https://github.com/kp4md/TunaTinS/releases/tag/v2.3.0)
-
-# [Click here for the Full User Instruction Manual in the Wiki](https://github.com/kp4md/TunaTinS/wiki)
 
 ## Required Libraries 
 Use the Arduino IDE Library Manager to install the [Adafruit SSD_1306 library](https://github.com/adafruit/Adafruit_SSD1306) and NT7S's [Etherkit Si5351 library](https://github.com/etherkit/Si5351Arduino) before compiling this sketch. The Upload Procedure for the libraries and sketch is posted [in the Wiki](https://github.com/kp4md/TunaTinS/wiki/Arduino-Upload-Procedure)
