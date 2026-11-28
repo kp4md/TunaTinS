@@ -21,6 +21,9 @@
 <img width="1570" height="857" alt="RelayMOSFET" src="https://github.com/user-attachments/assets/08e7e311-0e67-45bd-bf84-483577c701fe" />
 <img width="736" height="412" alt="BS170" src="https://github.com/user-attachments/assets/a9855c78-2052-4fc4-b1cd-a82d0130f324" />
 
+## [Try the Wokwi Simulator](https://wokwi.com/projects/481905694755284993)
+[<img width="1920" height="1080" alt="TunaTinSv2 3 3_Wokwi" src="https://github.com/user-attachments/assets/c77c41f5-5da0-454d-ac1d-3d6e5695d835" />](https://wokwi.com/projects/481905694755284993)
+
 **Required Libraries**
 Use the Arduino IDE Library Manager to install the [Adafruit SSD_1306 library](https://github.com/adafruit/Adafruit_SSD1306) and NT7S's [Etherkit Si5351 library](https://github.com/etherkit/Si5351Arduino) in the Arduino IDE before compiling this sketch.
 
