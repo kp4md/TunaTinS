@@ -36,7 +36,7 @@ Global variables use 667 bytes (32%) of dynamic memory, leaving 1381 bytes for l
 
 ---
 
-# Arduino Nano Si5351 VFO Sketch TunaTinS_v2.3.2 with 10 MHz Calibration and Keyer (26 NOV 2026)
+# Arduino Nano Si5351 VFO Sketch TunaTinS_v2.3.2 with Iambic Keyer and 0.1 ppm Frequency Calibration (26 NOV 2026)
 
 ## [TunaTinS_v2.3.2](https://github.com/kp4md/TunaTinS/releases/tag/v2.3.2) is an incremental release of the Tuna Tin S VFO/Low Power (QRP) HF transmitter Arduino Nano sketch incorporating the following changes since v2.3.1:
 
