@@ -102,24 +102,22 @@ After calibration, your Si5351 VFO frequency will be accurate to within 0.1 ppm,
 
 ## Overview:
 
-The Tuna Tin S v2.3.1 is a compact, Arduino-based QRP telegraphy transmitter with:
+The Tuna Tin S v2.3.3 is a compact, Arduino-based QRP telegraphy transmitter with:
 1. Si5351 frequency synthesizer.
 2. OLED display (128×64, SSD1306).
 3. EC11 (KY-040) rotary encoder with push-button.
-4. TR switch input for transmit mode.
+4. TR switch input to select Semi break-in or MOX operation.
 5. Straight key or iambic keyer adjustable from 8 wpm to 40 wpm.
 6. 700 Hz sidetone available from Arduino Nano pin D9.
-7. In addition to controlling the Tuna Tin S transmitter frequencies, the software allows the Si5351 to serve as a low-level signal source (VFO) continuously variable from 4 kHz through 225 MHz.
-8. The software incorporates a frequency calibration mode that can achieve 0.1 ppm accuracy over that frequency range. The calibration factor is stored in non-volatile EEPROM memory.
-9. Starting with version 2.3.1 the 60 meter band can be accessed as either discrete channels or the WRC-15 5351.5 - 5366.5 kHz band.
-10. Each of the 15 amateur radio frequency bands defaults to its QRP CW calling frequency upon power up.
-11. Each frequency band retains its last used frequency in memory while powered up.
-12. The user may define and store a default startup frequency in non-volatile memory.
-13. The frequency calibration factor (ppb) and the user-defined default startup frequency are stored in EEPROM memory that retains the data even when the power is off.
+7. Starting with version 2.3.1 the 60 meter band can be accessed as either five discrete channels or the WRC-15 5351.5 - 5366.5 kHz band.
+8. Each power up restores the default QRP CW calling frequencies to all amateur radio frequency bands.
+9. In addition to controlling the Tuna Tin S transmitter frequencies, the Si5351 can serve as a low-level signal source continuously variable from 4 kHz through 225 MHz with 0.1 ppm frequency accuracy.
+10. The frequency calibration mode can achieve 0.1 ppm accuracy over the frequency range. The user may store the calibration factor in non-volatile EEPROM memory that is restored upon power up.
+11. The user may define and store a default startup frequency, band, and keyer speed in non-volatile EEPROM memory that are restored upon power up.
 
 ## Notes
 
-1. NT7S’s Etherkit Si5351 library replaces the Adafruit Si5351 library in the original sketch.  This Etherkit Si5351 library automates the PLL setup and offers continuous RF spectrum coverage from 4 kHz through 225 MHz.
+1. NT7S’s Etherkit Si5351 library replaces the Adafruit Si5351 library from the original sketch.  This Etherkit Si5351 library automates the PLL setup and offers continuous RF spectrum coverage from 4 kHz through 225 MHz.
 2. The Si5351 synthesizer covers all 15 amateur radio frequency bands with presets for QRP calling frequencies from 137 kHz (2200m) through 222 MHz (1.25m).  
 3. The encoder serves multiple functions:   **Rotation** → adjusts a frequency digit or step size.   **A quick tap (<0.5s)** → alternates the encoder between digit select and digit adjust modes.   **A medium press (0.5-1.5s)** → toggles between straight key and iambic keyer modes.   **Press, hold and rotate** → adjusts Keyer speed between 8 and 40 words per minute in Iambic Keyer Mode, adjusts the semi break-in relay hang time in Straight Keyer Mode.   **A long press (1.5-3s)** → toggles between normal operating mode and calibration mode.   **A very long press (>3s)** → saves the displayed frequency as a new user-defined startup frequency (in normal mode) or saves the displayed ppb crystal correction factor (in calibration node) into non-volatile EEPROM.
 4. The tuning steps are now: Band change, 1 MHz, 100 kHz, 10 kHz, 1 kHz, 100 Hz, 10 Hz and 1 Hz, in either direction.  The 60m band tuning steps through the USA's five discrete 5 MHz channels.
