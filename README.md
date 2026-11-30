@@ -18,7 +18,7 @@
 
 3. **Hardware Modification**  The Semi Break-In function requires the addition of a suitable logic-level N-channel MOSFET such as a BS170 as a low-side switch for the antenna relay coil, a flyback diode across the relay coil, with its cathode toward the positive coil supply, and a gate pulldown resistor (typically 100 kΩ) so the relay remains off while the Arduino is resetting or starting up.
 
-<img width="1570" height="857" alt="RelayMOSFET" src="https://github.com/user-attachments/assets/08e7e311-0e67-45bd-bf84-483577c701fe" />
+<img width="1570" height="857" alt="RelayMOSFET" src="https://github.com/user-attachments/assets/33c10ce8-04a6-4f97-8ebb-342378029688" />
 <img width="736" height="412" alt="BS170" src="https://github.com/user-attachments/assets/a9855c78-2052-4fc4-b1cd-a82d0130f324" />
 
 ## [Try the Wokwi Simulator](https://wokwi.com/projects/481905694755284993)
@@ -99,6 +99,13 @@ or uploading [a separate Si5351 calibration sketch](https://github.com/etherkit/
 The better practice described here eliminates those extra tasks and increases user convenience by incorporating the frequency calibration calculations and storage into the main VFO sketch with the addition of: a few variables; several lines of code; and storing the ppb correction factor in non-volatile EEPROM memory.  The user can now calibrate the Si5351 frequency to 0.1 ppm using the rotary encoder and a receiver tuned to WWV or other accurate 10 MHz frequency standard or a frequency counter and save it to non-volatile memory with a button push. This code update is deeply optimized for memory size and execution speed and is significantly improved.
 
 After calibration, your Si5351 VFO frequency will be accurate to within 0.1 ppm, e.g., within 1 Hz at 10 MHz, and can also serve as a secondary frequency standard over its entire 4 kHz to 255 MHz range.  Variations in ambient temperature can also cause [a frequency drift of about 1-2 Hz](https://www.qsl.net/zl1bpu/DOCS/The%20Denwood%20Matchbox%20Oven%203.pdf) at HF frequencies.
+
+## Sidetone Hardware
+
+Firmware v2.3.0 added an audible sidetone output from Arduino Nano pin D9.  
+This 8 ohm passive electromagnetic buzzer is connected to pin D9 through a 220 ohm series resistor and a parallel flyback diode.  
+This type of passive buzzer renders a maximum volume between 2000 and 2500 Hz.
+<img width="1408" height="768" alt="TunaTinSSidetone" src="https://github.com/user-attachments/assets/7aa7ff9c-06c9-4df5-83b5-869debbc88e3" />
 
 ## Overview:
 
