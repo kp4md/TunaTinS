@@ -78,7 +78,7 @@ This updated Arduino sketch is based on Fontana's original code with and incorpo
 
 ---
 
-# Arduino Nano Si5351 VFO Sketch TunaTinS_v2.3.1 with 10 MHz Calibration and Keyer (15 DEC 2025)
+# Arduino Nano Si5351 VFO Sketch TunaTinS_v2.3.1 with Iambic Keyer and 0.1 ppm Frequency Calibration (15 DEC 2025)
 
 This updated Arduino sketch is based on Fontana's original code with the enhancements enumerated below.
 The original sketch required installation of the Adafruit SSD1306 (Adafruit_SSD1306.h) and the Adafruit Si5351 (Adafruit_SI5351.h) Libraries into the Arduino IDE for compilation. 
