@@ -1,3 +1,45 @@
+# **TunaTinS_v2.3.4 Arduino Si5351 VFO with Iambic Keyer, Semi Break-in, 0.1 ppm Frequency Calibration & Receiver Local Oscillator**
+
+## **TunaTinS_v2.3.4 is an incremental release of the Tuna Tin S VFO/Low Power (QRP) HF transmitter Arduino Nano sketch incorporating the following changes since v2.3.3:**
+
+1. **The OLED now confirms each duration encoder press with a plain language message:**   
+
+    **A quick tap to the encoder (<0.5s)** displays "Digit Adjust" or "Digit Select".  
+    **A Medium Press (0.5-1.5s)** displays "Iambic Keyer" or "Straight Key".  
+    **A Long Press (1.5-3s)** displays "Calibration On" or "Calibration Aborted".  
+    **A Very Long Press (>3s)** displays "Calibration Saved" or "Defaults Saved".
+    
+3. **Receiver Local Oscillator:**  In addition to the Si5351 synthesizer CLK1 output providing the transmitter frequency, the user may optionally program a separate CLK0 output to serve as a tracking fixed-frequency offset local oscillator for a companion superheterodyne or direct conversion receiver.  The Arduino Nano enables the CLK0 output during reception and disables it during transmission.  
+
+To enable the local oscillator and set the offset frequency edit lines 87 and 88 in the sketch.
+
+    // Optional receiver local oscillator on Si5351 CLK0
+    const bool lo_enable = false; // Set true to enable Receiver Local Oscillator signal from Si5351 CLK0
+    const long if_hz = -700L;     // "RIT" or Receiver IF offset in Hz; positive or negative. E.g.-700L gives a 700 Hz tone when tuned to the high side of a CW signal on a Direct Conversion Receiver
+
+To enable Receiver Local Oscillator signal from Si5351 CLK0 change Line 87 to:
+
+    const bool lo_enable = true; 
+
+Change the value of if_hz in Line 88 to set the Local Oscillator offset frequency.  
+
+    const long if_hz = -700L;    
+
+Negative values set the offset below the transmitter frequency and vice versa.  The number should be a whole number in Hz immediately followed by the "L;"  E.g. const long if_hz = -700L; gives a received CW signal a 700 Hz tone when listening to the high side of the operating frequency on a Direct Conversion Receiver, and const long if_hz = 10700000L; gives a Local Oscillator signal 10.7 MHz above the transmitter frequency.
+
+If necessary to change the CLK0 Local Oscillator signal level, uncomment and edit the Si5351 drive level in Line 479.  The permissible arguments are: **SI5351_DRIVE_2MA** (default), **SI5351_DRIVE_4MA**, **SI5351_DRIVE_6MA**, and **SI5351_DRIVE_8MA**.
+
+    // si5351.drive_strength(SI5351_CLK0, SI5351_DRIVE_8MA);  // uncomment and adjust if need to raise Receiver Local Oscillator level
+
+**Arduino Nano IDE Compiler Report:**
+
+    Sketch uses 28868 bytes (93%) of program storage space. Maximum is 30720 bytes.
+    Global variables use 673 bytes (32%) of dynamic memory, leaving 1375 bytes for local variables. Maximum is 2048 bytes.
+
+**Full Changelog**: https://github.com/kp4md/TunaTinS/compare/v2.3.3...v2.3.4
+
+---
+
 # TunaTinS_v2.3.3 Arduino Si5351 VFO with Iambic Keyer, Semi Break-in and 0.1 ppm Frequency Calibration (27 NOV 2026)
 
 ## **TunaTinS_v2.3.3 is an incremental release of the Tuna Tin S VFO/Low Power (QRP) HF transmitter Arduino Nano sketch incorporating the following changes since v2.3.2:**
