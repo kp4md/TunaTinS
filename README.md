@@ -1,4 +1,4 @@
-# **TunaTinS_v2.3.4 Arduino Si5351 VFO with Iambic Keyer, Semi Break-in, 0.1 ppm Frequency Calibration & Receiver Local Oscillator**
+# **TunaTinS_v2.3.4 Arduino Si5351 VFO with Iambic Keyer, Semi Break-in, 0.1 ppm Frequency Calibration & Receiver Local Oscillator (30 NOV 2026)**
 
 ## **TunaTinS_v2.3.4 is an incremental release of the Tuna Tin S VFO/Low Power (QRP) HF transmitter Arduino Nano sketch incorporating the following changes since v2.3.3:**
 
