@@ -145,8 +145,8 @@ After calibration, your Si5351 VFO frequency will be accurate to within 0.1 ppm,
 ## Sidetone Hardware
 
 Firmware v2.3.0 added an audible sidetone output from Arduino Nano pin D9.  
-This 8 ohm passive electromagnetic buzzer is connected to pin D9 through a 220 ohm series resistor and a parallel flyback diode.  
-This type of passive buzzer renders a maximum volume between 2000 and 2500 Hz.
+This 9055 passive electromagnetic buzzer is connected to pin D9 through a 220 ohm series resistor and a parallel flyback diode.  
+This type of passive buzzer renders a maximum volume around 2,700 Hz ± 300 Hz.
 <img width="1408" height="768" alt="TunaTinSSidetone" src="https://github.com/user-attachments/assets/7aa7ff9c-06c9-4df5-83b5-869debbc88e3" />
 
 ## Overview:
