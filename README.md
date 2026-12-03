@@ -1,3 +1,18 @@
+# **TunaTinS_v2.3.5 Arduino Si5351 VFO with Iambic Keyer, Semi Break-in, 0.1 ppm Frequency Calibration & Receiver Local Oscillator (02 DEC 2026)**
+
+## **TunaTinS_v2.3.5 Arduino Si5351 VFO Sketch is a minor release that adds one menu action:**
+Two quick taps to the encoder pushbutton toggles the sidetone on or off.
+
+**Arduino Nano Compiler Report**
+
+    Sketch uses 29214 bytes (95%) of program storage space. Maximum is 30720 bytes.
+    Global variables use 678 bytes (33%) of dynamic memory, leaving 1370 bytes for local variables. Maximum is 2048 bytes.
+
+**Full Changelog**: https://github.com/kp4md/TunaTinS/compare/v2.3.4...2.3.5
+
+**[Download TunaTinS_v2.3.5.ino](https://github.com/kp4md/TunaTinS/releases/download/2.3.5/TunaTinS_2.3.5.ino)**
+
+
 # **TunaTinS_v2.3.4 Arduino Si5351 VFO with Iambic Keyer, Semi Break-in, 0.1 ppm Frequency Calibration & Receiver Local Oscillator (30 NOV 2026)**
 
 ## **TunaTinS_v2.3.4 is an incremental release of the Tuna Tin S VFO/Low Power (QRP) HF transmitter Arduino Nano sketch incorporating the following changes since v2.3.3:**
